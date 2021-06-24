@@ -4,7 +4,6 @@ Welcome to the Sudoku-Solver Documentation! This is a detail documentation of al
 
 ## Pages
 
-<ol>
-<li>[SudokuFuncs]</li>
-<li>[SudokuGUI]</li>
-</ol>
+
+1. [SudokuFuncs](https://github.com/Raj-Srikar/Sudoku-Solver/wiki/SudokuFuncs)</li>
+2. [SudokuGUI](https://github.com/Raj-Srikar/Sudoku-Solver/wiki/SudokuGUI)
