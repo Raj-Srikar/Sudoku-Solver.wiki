@@ -1,4 +1,4 @@
-## Functions in SudokuFuncs.py
+## Functions in [SudokuFuncs.py](https://github.com/Raj-Srikar/Sudoku-Solver/blob/main/SudokuFuncs.py)
 
 ### all_combinations(li)
 Intitializes the 'combo_recursion' function, which will append the final list to the list, 'return_list'.
